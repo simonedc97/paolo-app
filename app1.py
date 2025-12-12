@@ -326,7 +326,7 @@ def fig_sens_diff_pct(df: pd.DataFrame, ticker: str) -> go.Figure:
 # STREAMLIT UI
 # ==========================================================
 st.set_page_config(page_title="Thesis Dashboard", layout="wide")
-st.title("Paolo Gaudiano – Dal pricing Teorico alla realtà di mercato")
+st.title("Paolo Gaudiano – Dal pricing teorico alla realtà di mercato")
 
 data = load_all_data()
 tickers = available_tickers(data)
@@ -375,5 +375,5 @@ elif tab == "Crash Prob":
     st.plotly_chart(fig_crash(df, ticker), use_container_width=True)
 
 
-st.divider()
-st.caption("Se qualche grafico è vuoto: controlla i nomi delle colonne nei CSV (Date/Expiry/Data ecc.).")
+#st.divider()
+#st.caption("Se qualche grafico è vuoto: controlla i nomi delle colonne nei CSV (Date/Expiry/Data ecc.).")
